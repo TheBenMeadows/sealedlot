@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/sealedlot/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/sealedlot)
+
 # Sealed Lot
 
 Sealed Lot is a sealed-bid auction house on Gno.land. Bidders send the SHA-256 hash of their bid together with a deposit, so no one, the seller included, can read a bid until the reveal window opens. The highest revealed bid at or above the reserve wins and pays the second-highest revealed bid, or the reserve if that is higher. In this second-price (Vickrey) auction, bidding your true value is the best strategy: bidding more risks paying more than the lot is worth to you, and bidding less only risks losing a lot you would have paid for.
